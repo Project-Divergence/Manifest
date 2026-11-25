@@ -1119,4 +1119,7 @@
   </project>
   <!-- END open-source projects -->
 
+ <!-- divergence stuff -->
+  <include name="remove.xml" />
+
 </manifest>
