@@ -126,4 +126,14 @@
   <project name="android_vendor_qcom_opensource_usb" path="vendor/qcom/opensource/usb" groups="pakala-vendor,qcom" remote="lineage" />
   <project name="android_vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" groups="pakala-vendor,qcom" remote="lineage" />
   <project name="android_vendor_qcom_opensource_wfd-commonsys" path="vendor/qcom/opensource/commonsys/wfd" groups="pakala-video,qcom" remote="lineage" />
+
+  <project name="android_device_qcom_sepolicy" path="device/qcom/sepolicy" groups="qcom,qssi" remote="lineage" />
+  <project name="android_device_qcom_sepolicy" path="device/qcom/sepolicy-legacy-um" groups="qcom,sdm660" remote="lineage" />
+
+  <project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/legacy-um" groups="lahaina,qcom" remote="lineage" revision="lineage-24.0-legacy-um" />
+  <project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8450" groups="qcom,waipio-vendor" remote="lineage" revision="lineage-24.0-caf-sm8450" />
+  <project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8550" groups="kailua-vendor,qcom" remote="lineage" revision="lineage-24.0-caf-sm8550" />
+  <project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8650" groups="lanai-vendor,qcom" remote="lineage" revision="lineage-24.0-caf-sm8650" />
+  <project name="android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8750" groups="pakala-vendor,qcom" remote="lineage" revision="lineage-24.0-caf-sm8750" />
+
 </manifest>
