@@ -101,4 +101,29 @@
   <project name="android_vendor_qcom_opensource_display-core" path="hardware/qcom-caf/sm8750/display/core" groups="qcom" remote="lineage" revision="lineage-24.0-caf-sm8750" />
   <project name="android_vendor_qcom_opensource_display-intf" path="hardware/qcom-caf/sm8450-6.6/display/intf" groups="qcom" remote="lineage" revision="lineage-24.0-caf-sm8450-6.6" />
   <project name="android_vendor_qcom_opensource_display-intf" path="hardware/qcom-caf/sm8750/display/intf" groups="qcom" remote="lineage" revision="lineage-24.0-caf-sm8750" />
+
+  <project name="android_vendor_qcom_opensource_audio" path="vendor/qcom/opensource/commonsys/audio" groups="qcom,qssi" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_audio-commonsys-intf" path="vendor/qcom/opensource/commonsys-intf/audio" groups="qcom,qssi" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_audio-hal_st-hal" path="vendor/qcom/opensource/audio-hal/st-hal" groups="lahaina,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_audio-hal_st-hal-ar" path="vendor/qcom/opensource/audio-hal/st-hal-ar" groups="pakala-audio,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_audio-hal_st-hal-ar" path="vendor/qcom/opensource/audio-hal/st-hal-ar-legacy" groups="lanai-audio,qcom" remote="lineage" />
+
+  <project name="android_vendor_qcom_opensource_core-utils-sys" path="vendor/qcom/opensource/core-utils-sys" groups="qcom,qssi" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_core-utils-vendor" path="vendor/qcom/opensource/core-utils-vendor" groups="pakala-vendor,qcom" remote="lineage" />
+
+  <project name="android_vendor_qcom_opensource_dataservices" path="vendor/qcom/opensource/dataservices" groups="pakala-vendor,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_display" path="vendor/qcom/opensource/display" groups="qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_display-commonsys" path="vendor/qcom/opensource/commonsys/display" groups="qcom,qssi" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_display-commonsys-intf" path="vendor/qcom/opensource/commonsys-intf/display" groups="qcom,qssi" remote="lineage" />
+
+  <project name="android_vendor_qcom_opensource_fm-commonsys" path="vendor/qcom/opensource/commonsys/fm" groups="qcom,qssi" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" groups="pakala-vendor,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_interfaces" path="vendor/qcom/opensource/interfaces" groups="qcom,qssi" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_libfmjni" path="vendor/qcom/opensource/libfmjni" groups="qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_libvmmem" path="vendor/qcom/opensource/libvmmem" groups="k2c-le,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" groups="pakala-vendor,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_thermal-engine" path="vendor/qcom/opensource/thermal-engine" groups="pakala-vendor,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_usb" path="vendor/qcom/opensource/usb" groups="pakala-vendor,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_vibrator" path="vendor/qcom/opensource/vibrator" groups="pakala-vendor,qcom" remote="lineage" />
+  <project name="android_vendor_qcom_opensource_wfd-commonsys" path="vendor/qcom/opensource/commonsys/wfd" groups="pakala-video,qcom" remote="lineage" />
 </manifest>
