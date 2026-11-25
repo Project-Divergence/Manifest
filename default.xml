@@ -8,6 +8,11 @@
            remote="aosp"
            sync-j="4" />
 
+<remote name="lineage"
+        fetch="https://github.com/LineageOS/"
+        review="https://review.lineageos.org/"
+        revision="lineage-24.0" />
+
   <superproject name="platform/superproject" remote="aosp" revision="android-latest-release"/>
   <contactinfo bugurl="go/repo-bug" />
 
@@ -1121,5 +1126,5 @@
 
  <!-- divergence stuff -->
   <include name="remove.xml" />
-
+  <include name="qcom.xml" />
 </manifest>
